@@ -1,0 +1,10 @@
+# Audit reports are generated per-project, not part of the plugin
+audit-reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

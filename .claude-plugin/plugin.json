@@ -1,0 +1,18 @@
+{
+  "name": "codebase-audit",
+  "description": "Enterprise-grade codebase audit plugin v2. 10+ automated tool scans (npm audit, tsc, eslint, knip, madge, license-checker), 110+ regex grep patterns, deep 73-point checklist per file, specialist validation, historical audit ledger with finding lifecycle tracking (OPEN→FIXED→VERIFIED→REGRESSED), automated diff reports between runs, and parallel fixes in isolated worktrees.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Tourly Engineering"
+  },
+  "keywords": [
+    "audit",
+    "security",
+    "testing",
+    "quality",
+    "code-review",
+    "bugs",
+    "edge-cases",
+    "performance"
+  ]
+}
