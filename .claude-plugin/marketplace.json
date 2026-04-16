@@ -1,0 +1,27 @@
+{
+  "name": "codebase-audit-marketplace",
+  "owner": {
+    "name": "Faris Alanazi",
+    "email": "f.alanazi@accenture.com"
+  },
+  "metadata": {
+    "description": "Enterprise-grade codebase audit plugin for Claude Code. One command to scan every line, fix every issue.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "codebase-audit",
+      "source": ".",
+      "description": "Comprehensive codebase audit — 110+ grep patterns, 73-point deep review, specialist validation, historical audit ledger, parallel fixes. One command to enterprise-grade.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Faris Alanazi"
+      },
+      "homepage": "https://github.com/Faris-Alanazi/codebase-audit",
+      "repository": "https://github.com/Faris-Alanazi/codebase-audit",
+      "license": "MIT",
+      "keywords": ["audit", "security", "testing", "code-review", "quality", "enterprise"],
+      "category": "development-workflows"
+    }
+  ]
+}
