@@ -1,5 +1,7 @@
 # codebase-audit
 
+![codebase-audit banner](banner.jpg)
+
 A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) plugin that transforms any codebase to enterprise-grade quality in one command.
 
 Fires parallel AI agents to scan every line of code, then fixes everything it finds.
